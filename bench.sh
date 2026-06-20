@@ -12,8 +12,8 @@ DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 RUNS="${RUNS:-5}"
 FILE="${FILE:-$DIR/citylots.json}"
 
-LABELS=('JSON.parse' 'bote' '@streamparser/json' 'JSONStream' 'oboe.js' 'stream-json')
-SCRIPTS=('json-parse' 'bote' 'streamparser' 'jsonstream' 'oboe' 'stream-json')
+LABELS=('JSON.parse' 'bote' '@streamparser/json' 'JSONStream' 'oboe.js' 'stream-json', 'json-web-streams')
+SCRIPTS=('json-parse' 'bote' 'streamparser' 'jsonstream' 'oboe' 'stream-json', 'json-web-streams')
 
 if [[ ! -f "$FILE" ]]; then
   echo "fixture not found: $FILE" >&2
